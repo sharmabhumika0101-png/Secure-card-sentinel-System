@@ -91,7 +91,7 @@ Do not upload passwords, API keys, email credentials, or other sensitive informa
 ### 7. Run the application
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py                                                                    
 ```
 
 ## Machine Learning Approach
