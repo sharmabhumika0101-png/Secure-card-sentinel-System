@@ -93,7 +93,68 @@ Do not upload passwords, API keys, email credentials, or other sensitive informa
 ```bash
 python -m streamlit run app.py                                                                    
 ```
+## Application Screenshots
 
+### 1. System Overview Dashboard
+The main dashboard provides an overview of the SecureCard Sentinel system and its key statistics.
+
+![System Overview](screenshots/System-overview.png)
+
+### 2. User Authentication
+
+**Login Page**
+
+![Login Page](screenshots/Login%20pg.png)
+
+**Signup Page**
+
+![Signup Page](screenshots/Signup%20Page.png)
+
+### 3. Admin Panel
+
+The admin panel provides administrative access and system management functionality.
+
+![Admin Panel](screenshots/Admin%20Panel.png)
+
+### 4. Live Transaction Monitoring
+
+Monitor transactions and identify potentially fraudulent activities.
+
+![Live Monitor](screenshots/Live-Monitor.png)
+
+### 5. Fraud Detection
+
+View fraud detection results generated through the machine learning model and rule-based engine.
+
+![Fraud Detection](screenshots/Fraud-Detection.png)
+
+### 6. Analytical Dashboard
+
+Visualize transaction patterns and fraud-related insights through interactive analytics.
+
+![Analytics Dashboard](screenshots/analytics-dashboard.png)
+
+### 7. Incident and Alert Management
+
+![Incident Alerts](screenshots/incident-alerts.png)
+
+### 8. AI Chatbot
+
+The integrated chatbot provides assistance with system-related queries.
+
+![AI Chatbot](screenshots/AI%20Chatbot.png)
+
+### 9. Fraud Simulation
+
+![Fraud Simulator](screenshots/fraud-simulator.png)
+
+### 10. Transaction History
+
+![Transaction History](screenshots/Transaction-history.png)
+
+### 11. Alert Dispatch
+
+![Alert Dispatch](screenshots/Alert%20Dispatch.png)
 ## Machine Learning Approach
 
 The project uses a combination of:
