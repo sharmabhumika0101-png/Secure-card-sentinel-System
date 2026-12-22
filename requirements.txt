@@ -4,3 +4,10 @@ numpy
 scikit-learn
 joblib
 twilio
+streamlit
+pandas
+numpy
+scikit-learn
+python-dotenv
+werkzeug
+plotly
